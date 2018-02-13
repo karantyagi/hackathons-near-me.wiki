@@ -1,5 +1,7 @@
 # __Next Up__
 
+0) use chronjob, Linux,daemon ,scrap once every 24 hours
+
 1) Saving a text file version everytime the crawler runs. 
    Like V2018_02_12.txt for 12th Feb.
    Implement version, log files of DB to track changes etc... implement this concept at a basic level.
