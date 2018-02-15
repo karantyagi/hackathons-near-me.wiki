@@ -1,5 +1,12 @@
 # __Next Up__
 
+0.0) To mine extra info about all hackathon main pages: use tags in head : 
+     `google:`
+     Which tags hep in SEO
+     html5 documentation head tags convention
+     html5 head tag coding standard
+
+
 0) use chronjob, Linux,daemon ,scrap once every 24 hours
 
 1) Saving a text file version everytime the crawler runs. 
