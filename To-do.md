@@ -1,10 +1,10 @@
 # __Next Up__
 
-0.0) To mine extra info about all hackathon main pages: use tags in head : 
-     `google:`
-     Which tags hep in SEO
-     html5 documentation head tags convention
-     html5 head tag coding standard
+0.0) To mine extra info about all hackathon main pages: use tags in head : <br>
+     `google:`<br>
+     Which tags hep in SEO <br>
+     html5 documentation head tags convention <br>
+     html5 head tag coding standard <br>
 
 
 0) use chronjob, Linux,daemon ,scrap once every 24 hours
