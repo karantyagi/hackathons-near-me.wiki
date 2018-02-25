@@ -7,7 +7,7 @@
      html5 head tag coding standard <br>
 
 
-0) use chronjob, Linux,daemon ,scrap once every 24 hours
+0) use chronjob, Linux,daemon ,scrap once every 5th day or whatever time suits me better
 
 1) Saving a text file version everytime the crawler runs. 
    Like V2018_02_12.txt for 12th Feb.
