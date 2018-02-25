@@ -6,8 +6,9 @@
      html5 documentation head tags convention <br>
      html5 head tag coding standard <br>
 
+0.1) Make a log file to store the date and time when the crawler /scraper was last run 
 
-0) use chronjob, Linux,daemon ,scrap once every 5th day or whatever time suits me better
+0) use cronjob, Linux, daemon, scrap once every 5th day or whatever time suits me better
 
 1) Saving a text file version everytime the crawler runs. 
    Like V2018_02_12.txt for 12th Feb.
