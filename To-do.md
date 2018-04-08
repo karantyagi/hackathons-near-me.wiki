@@ -1,5 +1,7 @@
 # __Next Up__
 
+> Website v/s webapp(hosted on HEROKU) - RESTful, Django python website v/s RESTful Flask API - Python
+
 0.0) To mine extra info about all hackathon main pages: use tags in head : <br>
      `google:`<br>
      Which tags hep in SEO <br>
